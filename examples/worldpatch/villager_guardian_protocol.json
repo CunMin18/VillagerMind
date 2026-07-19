@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "id": "villager_guardian_protocol",
+  "goal": "survive",
+  "enabled": true,
+  "triggers": [
+    {
+      "type": "villager_hurt",
+      "interval": 0
+    }
+  ],
+  "conditions": [
+    {
+      "type": "hostile_nearby",
+      "radius": 12
+    }
+  ],
+  "actions": [
+    {
+      "type": "apply_effect",
+      "target": "nearby_villagers",
+      "effect": "minecraft:resistance",
+      "duration": 240,
+      "amplifier": 1,
+      "radius": 12
+    },
+    {
+      "type": "apply_effect",
+      "target": "nearby_hostiles",
+      "effect": "minecraft:weakness",
+      "duration": 240,
+      "amplifier": 1,
+      "radius": 12
+    },
+    {
+      "type": "broadcast_message",
+      "message": "守卫协议已启动：村民获得抗性，附近敌对生物被削弱。",
+      "radius": 32
+    }
+  ]
+}

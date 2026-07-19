@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.cunmin18.villager_mind.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "VillagerBrainMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
